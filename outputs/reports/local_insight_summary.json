@@ -1,0 +1,98 @@
+{
+  "top_ticket_types": {
+    "refund request": 1752,
+    "technical issue": 1747,
+    "cancellation request": 1695,
+    "product inquiry": 1641,
+    "billing inquiry": 1634
+  },
+  "worst_satisfaction_categories": {
+    "refund request": 2.93,
+    "technical issue": 2.96,
+    "product inquiry": 3.02,
+    "billing inquiry": 3.03,
+    "cancellation request": 3.03
+  },
+  "longest_resolution_categories": {
+    "billing inquiry": NaN,
+    "cancellation request": NaN,
+    "product inquiry": NaN,
+    "refund request": NaN,
+    "technical issue": NaN
+  },
+  "unresolved_ticket_types": {
+    "cancellation request": 1179,
+    "technical issue": 1167,
+    "refund request": 1156,
+    "product inquiry": 1108,
+    "billing inquiry": 1090
+  },
+  "common_words_in_low_rated_tickets": [
+    [
+      "the",
+      3497
+    ],
+    [
+      "i",
+      2926
+    ],
+    [
+      "product",
+      2219
+    ],
+    [
+      "purchased",
+      1876
+    ],
+    [
+      "issue",
+      1491
+    ],
+    [
+      "to",
+      1438
+    ],
+    [
+      "m",
+      1371
+    ],
+    [
+      "my",
+      1204
+    ],
+    [
+      "please",
+      1169
+    ],
+    [
+      "it",
+      1112
+    ],
+    [
+      "with",
+      1109
+    ],
+    [
+      "an",
+      973
+    ],
+    [
+      "a",
+      901
+    ],
+    [
+      "having",
+      859
+    ],
+    [
+      "assist",
+      837
+    ]
+  ],
+  "recommendations": [
+    "Prioritize process improvements for categories with the lowest satisfaction.",
+    "Investigate categories with the longest average resolution times.",
+    "Review unresolved ticket queues for recurring operational bottlenecks.",
+    "Use ticket descriptions to build routing and triage rules for faster support response."
+  ]
+}

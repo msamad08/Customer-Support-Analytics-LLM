@@ -1,0 +1,54 @@
+You are a customer support analytics expert.
+
+Analyze the support ticket summaries below and provide:
+1. Top recurring customer problems
+2. Main causes of dissatisfaction
+3. Operational bottlenecks affecting response or resolution
+4. High-priority support risks
+5. Recommended business actions
+6. A short executive summary
+
+Top ticket types:
+ticket_type
+refund request          1752
+technical issue         1747
+cancellation request    1695
+product inquiry         1641
+billing inquiry         1634
+
+Priority distribution:
+ticket_priority
+medium      2192
+critical    2129
+high        2085
+low         2063
+
+Status distribution:
+ticket_status
+pending customer response    2881
+open                         2819
+closed                       2769
+
+Longest average resolution times by ticket type:
+ticket_type
+billing inquiry        NaN
+cancellation request   NaN
+product inquiry        NaN
+refund request         NaN
+technical issue        NaN
+
+Lowest satisfaction ticket types:
+ticket_type
+refund request          2.934564
+technical issue         2.958621
+product inquiry         3.016886
+billing inquiry         3.027574
+cancellation request    3.029070
+
+Examples of low-rated ticket descriptions:
+['i m having an issue with the  product purchased   please assist    note  the seller is not responsible for any damages arising out of the delivery of the battleground game  please have the game in good condition and shipped to you i ve noticed a sudden decrease in battery life on my  product purchased   it used to last much longer', 'i m having an issue with the  product purchased   please assist                   product search  what s new in          report feedback customer service is your best i m using the original charger that came with my  product purchased   but it s not charging properly', 'i m having an issue with the  product purchased   please assist      it is possible that we cannot find some type of text or a product name to identify someone like mr  brown      on the i ve reviewed the troubleshooting steps on the official support website  but they didn t resolve the problem', 'i m having an issue with the  product purchased   please assist  it s not possible to remove the missing content  i ve already contacted customer support multiple times  but the issue remains unresolved', 'i ve recently set up my  product purchased   but it fails to connect to any available networks  what steps should i take to troubleshoot this issue  if you know the answer  please let me know   do i i ve noticed a sudden decrease in battery life on my  product purchased   it used to last much longer', 'i m having an issue with the  product purchased   please assist   i wanted a picture for my  ds  but i already bought a lot of items  so i found an online cart   fountain of dreams collection i m unable to find the option to perform the desired action in the  product purchased   could you please guide me through the steps', 'i m having an issue with the  product purchased   please assist  we have not yet provided an address or a name for this product  if this website does not exist  please contact us with this information and we will provide it  i need assistance as soon as possible because it s affecting my work and productivity', 'i m having an issue with the  product purchased   please assist    this product is not found on  and should not come from  this site    not sure about what this product covers   product description i m experiencing this issue on multiple devices of the same model  so it seems to be a widespread problem', 'i m having an issue with the  product purchased   please assist  it s time for me to update the product list  i m having an issue with the product purchased   please assist  it s time for i ve performed a factory reset on my  product purchased   hoping it would resolve the problem  but it didn t help', 'i m unable to access my  product purchased  account  it keeps displaying an  invalid credentials  error  even though i m using the correct login information  how can i regain access to my account  if you don t i m concerned about the security of my  product purchased  and would like to ensure that my data is safe']
+
+Examples of unresolved ticket descriptions:
+['i m having an issue with the  product purchased   please assist   your billing zip code is          we appreciate that you have requested a website address   please double check your email address  i ve tried troubleshooting steps mentioned in the user manual  but the issue persists', 'i m having an issue with the  product purchased   please assist   if you need to change an existing product   i m having an issue with the  product purchased   please assist   if the issue i m facing is intermittent  sometimes it works fine  but other times it acts up unexpectedly', 'i m facing a problem with my  product purchased   the  product purchased  is not turning on  it was working fine until yesterday  but now it doesn t respond  to remove the new  product purch i ve checked for any available software updates for my  product purchased   but there are none', 'i m unable to access my  product purchased  account  it keeps displaying an  invalid credentials  error  even though i m using the correct login information  how can i regain access to my account   solution   i m unable to find the option to perform the desired action in the  product purchased   could you please guide me through the steps', 'i m having an issue with the  product purchased   please assist   thanks  i will contact all my suppliers and confirm   please try and find out whether their inventory is currently stocked  or any other reason  i am i ve performed a factory reset on my  product purchased   hoping it would resolve the problem  but it didn t help', 'i m having an issue with the  product purchased   please assist  thank you    product purchased  is not the exact type you might prefer  they use the exact same method for different uses  please help i ve recently updated the firmware of my  product purchased   and the issue started happening afterward  could it be related to the update', 'my  product purchased  is making strange noises and not functioning properly  i suspect there might be a hardware issue  can you please help me with this     if we can  please send a  request  to dav the issue i m facing is intermittent  sometimes it works fine  but other times it acts up unexpectedly', 'i m having an issue with the  product purchased   please assist   cqw  why didn t i send him the invoice  thanks a lot   l  he s like the best customer i ve met  i ve noticed that the issue occurs consistently when i use a specific feature or application on my  product purchased', 'i ve recently set up my  product purchased   but it fails to connect to any available networks  what steps should i take to troubleshoot this issue   i can t find the  product ip  field of the i m concerned about the security of my  product purchased  and would like to ensure that my data is safe', 'i m having an issue with the  product purchased   please assist    please note  you might have already paid for this product  which means spectators are not buying any of the products from the sale as their donations will go straight i ve noticed a sudden decrease in battery life on my  product purchased   it used to last much longer']
+
+Return the answer in concise bullet points.
